@@ -25,4 +25,5 @@ The easiest way to write mathematical expressions is to use Inline JavaScript. A
 
 _Source: the original README file_
 
+My suggestion is to always use the inline JavaScript convention as it is the most compact.
 
