@@ -1,7 +1,7 @@
-There are multiple ways to study geometric algebra (GA). Thus, the contents are indexed in several different orders.
+There are multiple ways to study geometric algebra (GA). This wiki primarily focuses on practical applications of GA.
 
-# Practical Application Approach
+### Practical Application Approach
 [Unofficial GANJA Manual](https://github.com/cloudcell/ganja.js/wiki/Unofficial-GANJA-Manual)
 
-# Theoretical Basis Approach
+### Theoretical Basis Approach
 _to be continued_
