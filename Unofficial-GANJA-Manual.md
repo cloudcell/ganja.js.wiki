@@ -15,7 +15,7 @@ The easiest way to write mathematical expressions is to use Inline JavaScript. A
 |3          | x<<y     |  x*y      | x.Dot(y)        | A.Dot(x,y) |
 |3          | x&y      |  bar(bar(x)^^bar(y)) | x.Vee(y) | A.Vee(x,y) |
 |3          | x>>>y    |  x ** y ** hat(x) | x.Mul(y).Mul(x.Conjugate) | A.sw(x,y)
-|2          | x*y      |  x**y     | x.Mul(y)        | A.Mul(x,y) | aka 'Geometric Product'
+|2          | x*y      |  x**y     | x.Mul(y)        | A.Mul(x,y) | Geometric Product
 |2          | x/y      |  x/y      | x.Div(y)        | A.Div(x,y) |
 |1          | x-y      |  x-y      | x.Sub(y)        | A.Sub(x,y) |
 |1          | x+y      |  x+y      | x.Add(y)        | A.Add(x,y) |
