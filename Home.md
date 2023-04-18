@@ -1,4 +1,4 @@
-There are multiple ways to study geometric algebra (GA). This wiki primarily focuses on learning GA through its practical application. 
+There are multiple ways to study geometric algebra (GA). This wiki primarily focuses on learning GA through practical application.
 
 On a very general level, each of the geometric primitives (spheres, circles, planes, lines, points) can be expressed by the same mathematical unit -- a multivector. For simplicity, although at the risk of sounding non-academic, the term 'multivector' can be expressed as a special "multidimensional vector." Different components of multivectors have different rules for mathematical operations over them. Collectively, these rules make up the geometric algebra.
 
