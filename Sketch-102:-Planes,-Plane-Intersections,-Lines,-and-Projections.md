@@ -105,12 +105,14 @@ If you move the points a bit, you can see how the projection of the point 'O' on
 
 [Here](https://github.com/cloudcell/ganja.js/wiki/Unofficial-GANJA-Manual) you can find a quick reference to the programming conventions used to express mathematical operations with multivectors.
 
-Below are screenshots from the official course notes by _____________
+Below are screenshots from Course Notes on Geometric Algebra for Computer Graphics (SIGGRAPH 2019) by Charles G. Gunn, Ph.D.
 
-**A sample of geometric constructions and formulas in 3D using PGA  (assuming normalized arguments)**
+**Table 1: A sample of geometric constructions and formulas in 3D using PGA (assuming normalized arguments)**
+
 ![image](https://user-images.githubusercontent.com/4019314/232820506-fedaa0e9-7abf-4205-b131-2f96b873a1cb.png)
 
-**More formulas in 3D using PGA focused on motors and bivectors**
+**Table 2: More formulas in 3D using PGA focused on motors and bivectors**
+
 ![image](https://user-images.githubusercontent.com/4019314/232821029-f3992b03-dccc-43e1-ada8-eae4404ac0ac.png)
 
 
