@@ -1,0 +1,54 @@
+To demonstrate how powerful geometric algebra is, let's add a few more points and define two functions to define a planes and lines.
+The following sketch is based on the sketch 101 with functions mentioned above and their dynamic use within the graph function.
+```
+// Create a Clifford Algebra with 3,0,1 metric
+Algebra(3,0,1,()=>{
+    var point = (x,y,z)=>x*1e032+y*1e013+z*1e021+1e123; // point function
+
+    // define a plane using the regressive product operator, a.k.a. the V product, a.k.a. the "join" operator
+    // using a function so that the graph can be dynamically updated/animated later
+    var plane = (a,b,c)=>a&b&c;
+
+    // define a line using the outer product operator, a.k.a. the wedge/exterior product, a.k.a. the "meet" operator
+    // using a function so that the graph can be dynamically updated/animated later
+    var line = (a,b)=>a^b;
+
+    // Define points as multivectors
+    var A=point(0,.9,0);
+    var B=point(.8,-1,-.9);
+    var C=point(-.9,-1,-.9);
+    var D=point(0,0,0);
+    var E=point(-0.5,0.5,-1);
+    var F=point(0.5,0.5,1.5);
+
+    // Produce a graph in 3D
+    document.body.appendChild(this.graph(()=>{
+        // Define planes within the graph() function so that the graph can be
+        // dynamically updated/animated as we move the points
+        var p1 = plane(A,B,C);
+        var p2 = plane(D,E,F);
+
+        // meet planes in a line
+        var l1 = line(p1,p2);
+        return [
+            0x333333,A,"A",B,"B",C,"C",D,"D",E,"E",F,"F",   // draw points
+            0x33BBEE,[A,B,C],                               // draw a face
+            0xCCFFCC,[D,E,F],                               // draw a face
+            0x009988,[A,B],[A,C],[B,C],                     // draw edges
+            0xAA0000,l1,"l1",                               // draw the line
+        ];
+    },{
+        grid:true,      // draw a grid
+        labels:true,    // draw axis labels
+        lineWidth:3,    // set the width of the lines connecting the points
+    })); // end of graph
+}); // end of Algebra
+```
+
+With just 3 lines of code, one can define a section between two planes.
+
+![image](https://user-images.githubusercontent.com/4019314/232801417-57a68232-8884-4b0a-9586-8f0bd3153b55.png)
+
+If this is not impressive enough, we can add another point and draw lines perpendicular to the planes defined previously:
+
+
