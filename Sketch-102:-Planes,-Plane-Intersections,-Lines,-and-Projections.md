@@ -102,3 +102,15 @@ Algebra(3,0,1,()=>{
 If you move the points a bit, you can see how the projection of the point 'O' on the planes gets dynamically updated with just 2 lines of code:
 
 ![image](https://user-images.githubusercontent.com/4019314/232818271-d2504406-a417-4079-95d3-bbf2b133da8c.png)
+
+[Here](https://github.com/cloudcell/ganja.js/wiki/Unofficial-GANJA-Manual) you can find a quick reference to the programming conventions used to express mathematical operations with multivectors.
+
+Below are screenshots from the official course notes by _____________
+
+**A sample of geometric constructions and formulas in 3D using PGA  (assuming normalized arguments)**
+![image](https://user-images.githubusercontent.com/4019314/232820506-fedaa0e9-7abf-4205-b131-2f96b873a1cb.png)
+
+**More formulas in 3D using PGA focused on motors and bivectors**
+![image](https://user-images.githubusercontent.com/4019314/232821029-f3992b03-dccc-43e1-ada8-eae4404ac0ac.png)
+
+
