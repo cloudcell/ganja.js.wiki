@@ -29,7 +29,7 @@ My suggestion is to always use the inline JavaScript convention as it is the mos
 
 # Symbolic Calculator to Play with Expressions and Check Yourself
 
-[Here](https://enki.ws/ganja.js/examples/coffeeshop.html#cRMKujIfi&fullscreen&b+b)
+Please click [here](https://enki.ws/ganja.js/examples/coffeeshop.html#cRMKujIfi&fullscreen&b+b) to be redirected to the GA calculator.
 
 This is what you should see:
 
