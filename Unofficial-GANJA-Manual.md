@@ -27,3 +27,10 @@ _Source: the original README file_
 
 My suggestion is to always use the inline JavaScript convention as it is the most compact.
 
+# Symbolic Calculator to Play with Expressions and Check Yourself
+
+[Here](https://enki.ws/ganja.js/examples/coffeeshop.html#cRMKujIfi&fullscreen&b+b)
+
+This is what you should see:
+
+![image](https://user-images.githubusercontent.com/4019314/232692214-473d217b-a5d7-463e-b0bf-c7c4353d919b.png)
