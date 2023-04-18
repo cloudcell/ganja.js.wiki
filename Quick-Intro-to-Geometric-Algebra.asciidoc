@@ -2,5 +2,5 @@
 
 Geometric algebra, also known as Clifford algebra, is actually a set of algebras that can be aggregated into several groups. Whenever you read any material, make sure you are aware of what particular "variety" Clifford algebra the text describes. The variety is defined by the signature that is expressed by _Cl_~p,q,r~ where p, q, and r determine the mathematical properties of the algebra, i.e. the behavior of the basic units (called 'multivectors') and operations over them.
 
-Here is an excellent https://www.researchgate.net/publication/228955605_A_brief_introduction_to_Clifford_algebra[introduction into Geometric/Clifford algebra] which deals with its two varieties: homogeneous and conformal algebras. The focus of this wiki will primarily be on the homogeneous algebra, or projective geometric algebra (PGA).
+Here is an excellent https://www.researchgate.net/publication/228955605_A_brief_introduction_to_Clifford_algebra[introduction into Geometric/Clifford algebra] which deals with its two varieties: homogeneous and conformal algebras. The primary focus of this wiki will be on the homogeneous algebra, or projective geometric algebra (PGA).
 
