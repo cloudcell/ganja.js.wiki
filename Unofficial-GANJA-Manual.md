@@ -1,7 +1,7 @@
 # Mathematical Expression Conventions
 
 GANJA has an internal parser that can handle (in most cases) 4 different ways of expressing the same operation.
-The easiest way to write mathematical expressions is to use Inline JavaScript. According to internal documentation within ganja.js, AsciiMath convention might be used only if the formula is passed to ganja as a string.
+The easiest way to write mathematical expressions is to use Inline JavaScript. According to internal documentation within ganja.js, AsciiMath convention might be used only if the formula is passed as a string.
 
 |Precedence |Inline JavaScript | AsciiMath | Object Oriented | Functional
 |-----------|----------|-----------|-----------------|------------
