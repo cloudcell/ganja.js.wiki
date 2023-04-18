@@ -32,7 +32,7 @@ Algebra(3,0,1,()=>{
         return [
             0x333333,A,"A",B,"B",C,"C",D,"D",    // draw points
             0x33BBEE,[A,B,C],                    // draw a face
-            0x009988,[A,B],[A,C],[B,C],          // draw edges edges
+            0x009988,[A,B],[A,C],[B,C],          // draw edges
         ];
     },{
         grid:true,      // draw a grid
