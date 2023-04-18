@@ -34,3 +34,5 @@ My suggestion is to always use the inline JavaScript convention as it is the mos
 This is what you should see:
 
 ![image](https://user-images.githubusercontent.com/4019314/232692214-473d217b-a5d7-463e-b0bf-c7c4353d919b.png)
+
+Click on the "List of variables" link to see what variables are available for testing mathematical expressions and what values those variables hold.
