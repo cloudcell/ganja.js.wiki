@@ -46,4 +46,8 @@ Now, your screen might look something like this:
 
 ![image](https://user-images.githubusercontent.com/4019314/232774421-5585eb3f-99fa-4645-b05b-7a6d73173ad0.png)
 
+Ganja interface allows you to move the camera as well as the points. So you may want to adjust the view so it looks something like this.
 
+![image](https://user-images.githubusercontent.com/4019314/232775236-0d2df180-8db1-487d-994f-e817d12c3d17.png)
+
+This sketch shows the foundations of the platform. The next sketch will demonstrate basic operations with multivectors of geometric algebra within ganja.
