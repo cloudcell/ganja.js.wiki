@@ -27,12 +27,19 @@ _Source: the original README file_
 
 My suggestion is to always use the inline JavaScript convention as it is the most compact.
 
-# Symbolic Calculator to Play with Expressions and Check Yourself
+# Symbolic Calculators to Play with Expressions and Check Yourself
 
-Please click [here](https://enki.ws/ganja.js/examples/coffeeshop.html#cRMKujIfi&fullscreen&b+b) to be redirected to the GA calculator.
+Please click [here](https://enki.ws/ganja.js/examples/coffeeshop.html#cRMKujIfi&fullscreen&b+b) to be redirected to the 3D GA calculator.
 
 This is what you should see:
 
 ![image](https://user-images.githubusercontent.com/4019314/232692214-473d217b-a5d7-463e-b0bf-c7c4353d919b.png)
 
 Click on the "List of variables" link to see what variables are available for testing mathematical expressions and what values those variables hold.
+
+Please click [here](https://enki.ws/ganja.js/examples/coffeeshop.html#Z4Dyk9GY0&fullscreen) to be redirected to the 2D GA calculator.
+
+This is what you should see:
+
+![image](https://user-images.githubusercontent.com/4019314/233789917-97ed1450-4e2d-4530-9296-dba41827a732.png)
+
