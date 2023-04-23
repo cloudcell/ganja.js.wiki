@@ -5,8 +5,8 @@ Geometric algebra (GA), also known as Clifford algebra, is actually a set of alg
 Here is an excellent [introduction into geometric/Clifford algebra](https://www.researchgate.net/publication/228955605_A_brief_introduction_to_Clifford_algebra) which deals with its two varieties: homogeneous and conformal algebras. The primary focus of this wiki will be on the homogeneous algebra, or projective geometric algebra (PGA).
 
 ## Arithmetic Units of GA
-* **Multivector**
-The number of the basis vectors associated with the component of a multivector determine the grade. The scalar portion of a multivector has a grade of zero.
+* **Multivector** -- the key operand.
+* **Grade** -- the number of the basis vectors associated with the component of a multivector determine the grade. The scalar portion of a multivector has a grade of zero.
 
 ## Arithmetic Operations of GA
 * **Geometric product** (GP) -- the key operation. The rules of the multiplication are exhaustively described by the Cayley table. All other products cover portions of the Cayley table; however, there is no decomposition of the geometric product that works in all situations (i.e. there is no identity that will be true for arbitrary multivectors that would describe the decomposition of the geometric product into its components consisting of other types of products in a mutually exclusive and collectively exhaustive fashion). Some internet materials might create a false impression that there is a universal decomposition of the geometric product of two arbitrary multivectors; however, it is not **usually** the case. The identities that decompose the GP work only in specific cases, say, for a bivector and a multivector or between two multivectors of grade 1. There is, however, one case which breaks the GP up into two symmetric product and antisymmetric (aka **commutator**) product as follows:
