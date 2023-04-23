@@ -50,6 +50,7 @@ A Cayley table for Cl(2,0,1)
 ## Visuals of key concepts
 
 **Key Products**
+
 Blue dots represent the wedge/outer/exterior product, while red dots represent the inner/dot product
 
 ### 2D PGA
