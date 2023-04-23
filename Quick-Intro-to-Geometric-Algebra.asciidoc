@@ -9,11 +9,17 @@ Here is an excellent https://www.researchgate.net/publication/228955605_A_brief_
 The number of the basis vectors associated with the component of a multivector determine the grade. The scalar portion of a multivector has a grade of zero.
 
 ## Arithmetic Operations of GA
-* **Geometric product** -- the key operation. The rules of the multiplication are exhaustively described by the Cayley table. All other products cover portions of the Cayley table; however, there is no decomposition of the geometric product that works in all situations (i.e. there is no identity that will be true for arbitrary multivectors that would describe the decomposition of the geometric product into its components consisting of other types of products in a mutually exclusive and collectively exhaustive fashion).
-* **Outer product** (aka wedge product, exterior product) --
-* **Inner product** (aka dot product) -- 
+* **Geometric product** (GP) -- the key operation. The rules of the multiplication are exhaustively described by the Cayley table. All other products cover portions of the Cayley table; however, there is no decomposition of the geometric product that works in all situations (i.e. there is no identity that will be true for arbitrary multivectors that would describe the decomposition of the geometric product into its components consisting of other types of products in a mutually exclusive and collectively exhaustive fashion). Some internet materials might create a false impression that there is a universal decomposition of the geometric product; however, it is not the case.
+* **Outer product** (aka wedge product, exterior product) -- the product in which the resulting grade is equal to the **sum** of the grades of the components being multiplied. 
+* **Inner product** (aka dot product) -- the product in which the resulting grade is equal to the **difference** of the grades of the components being multiplied.
 * **Left contraction** -- 
 * **Right contraction** --
+* **Scalar product** -- 
+* **Commutator product** -- 
+
+
+
+
 
 
 
