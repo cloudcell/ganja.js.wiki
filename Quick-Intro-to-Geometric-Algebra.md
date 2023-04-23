@@ -9,7 +9,14 @@ Here is an excellent [introduction into geometric/Clifford algebra](https://www.
 The number of the basis vectors associated with the component of a multivector determine the grade. The scalar portion of a multivector has a grade of zero.
 
 ## Arithmetic Operations of GA
-* **Geometric product** (GP) -- the key operation. The rules of the multiplication are exhaustively described by the Cayley table. All other products cover portions of the Cayley table; however, there is no decomposition of the geometric product that works in all situations (i.e. there is no identity that will be true for arbitrary multivectors that would describe the decomposition of the geometric product into its components consisting of other types of products in a mutually exclusive and collectively exhaustive fashion). Some internet materials might create a false impression that there is a universal decomposition of the geometric product of two arbitrary multivectors; however, it is not the case. The identities that decompose the GP work only in specific cases, say, for a bivector and a multivector or between two multivectors of grade 1.
+* **Geometric product** (GP) -- the key operation. The rules of the multiplication are exhaustively described by the Cayley table. All other products cover portions of the Cayley table; however, there is no decomposition of the geometric product that works in all situations (i.e. there is no identity that will be true for arbitrary multivectors that would describe the decomposition of the geometric product into its components consisting of other types of products in a mutually exclusive and collectively exhaustive fashion). Some internet materials might create a false impression that there is a universal decomposition of the geometric product of two arbitrary multivectors; however, it is not **usually** the case. The identities that decompose the GP work only in specific cases, say, for a bivector and a multivector or between two multivectors of grade 1. There is, however, one case which breaks the GP up into two symmetric product and antisymmetric (aka **commutator**) product as follows:
+
+![image](https://user-images.githubusercontent.com/4019314/233867209-ee646cfa-5b60-43b9-bce9-3e42dc7b8217.png)
+
+A Cayley table for Cl(2,0,1)
+
+![image](https://user-images.githubusercontent.com/4019314/233866877-9bc5b887-2a8e-4f5c-8d10-7052d1d1cddb.png)
+
 * **Outer product** (aka wedge product, exterior product) -- the product in which the resulting grade is equal to the **sum** of the grades of the components being multiplied, as specified by the following formula:
 
 ![image](https://user-images.githubusercontent.com/4019314/233866198-5145e6eb-a512-4947-8428-e317d23e2d38.png)
@@ -39,7 +46,13 @@ The number of the basis vectors associated with the component of a multivector d
 ![image](https://user-images.githubusercontent.com/4019314/233866382-8a817b98-a1c7-4c0b-99d5-dfe1b61be537.png)
 
 
+# References:
 
+[1] https://www.researchgate.net/publication/2842332_The_Inner_Products_of_Geometric_Algebra
+
+[2]
+
+[3] Wikipedia
 
 
 
