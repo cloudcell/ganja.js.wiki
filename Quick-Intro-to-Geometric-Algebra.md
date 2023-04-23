@@ -45,6 +45,11 @@ A Cayley table for Cl(2,0,1)
 
 ![image](https://user-images.githubusercontent.com/4019314/233866382-8a817b98-a1c7-4c0b-99d5-dfe1b61be537.png)
 
+## Visuals of key concepts
+
+Blue dots represent the wedge/outer/exterior product, while red dots represent the inner/dot product
+![image](https://user-images.githubusercontent.com/4019314/233868904-4a90100d-f9e8-457c-8475-296f6efdcf47.png)
+
 
 # References:
 
@@ -53,6 +58,8 @@ A Cayley table for Cl(2,0,1)
 [2] https://www.sciencedirect.com/book/9780123694652/geometric-algebra-for-computer-science
 
 [3] https://en.wikipedia.org/wiki/Geometric_algebra
+
+[4] Thanks to @aap from the Discord channel for making the visual for the products
 
 
 
