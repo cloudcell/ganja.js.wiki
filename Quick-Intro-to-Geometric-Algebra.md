@@ -68,7 +68,9 @@ Blue dots represent the wedge/outer/exterior product, while red dots represent t
 
 [3] https://en.wikipedia.org/wiki/Geometric_algebra
 
-[4] Thanks to @aap from the bivector.net Discord channel for making the visuals for the products
+[4] Thanks to @aap from the bivector.net Discord channel for marking the visuals for the outer and inner products
+
+[5] https://bivector.net/tools.html?p=2&q=0&r=1
 
 
 
