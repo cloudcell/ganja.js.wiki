@@ -50,9 +50,9 @@ A Cayley table for Cl(2,0,1)
 
 [1] https://www.researchgate.net/publication/2842332_The_Inner_Products_of_Geometric_Algebra
 
-[2]
+[2] https://www.sciencedirect.com/book/9780123694652/geometric-algebra-for-computer-science
 
-[3] Wikipedia
+[3] https://en.wikipedia.org/wiki/Geometric_algebra
 
 
 
