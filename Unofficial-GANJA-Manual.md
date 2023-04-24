@@ -8,7 +8,7 @@ The easiest way to write mathematical expressions is to use Inline JavaScript. A
 |5          | x.Involute|  tilde(x) | x.Involute      | A.Involute(x) |
 |5          | x.Reverse|  ddot(x)  | x.Reverse       | A.Reverse(x) |
 |5          | ~x       |  hat(x)   | x.Conjugate     | A.Conjugate(x) |
-|5          |          |           |                 | A.UnDual(x) | the inverse of Dual(x)
+|5          |          |           | x.UnDual        | A.UnDual(x) | the inverse of Dual(x)
 |5          | !x       |  bar(x)   | x.Dual          | A.Dual(x) | 
 |4 right-to-left | x**-1    |  x^-1     | x.Inverse       | A.Inverse(x) |
 |4 right-to-left | x**y     |  x^y      | x.Pow(y)        | A.Pow(x,y) |
